@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<!-- ============================================================ -->
+<!-- GREENME - LANDING PAGE ESTÁTICA                              -->
+<!-- Stack: HTML5 + CSS3 nativo + Bootstrap 5 (CDN)               -->
+<!-- Archivos: index.html (estructura) + styles.css (estilos)     -->
+<!-- ============================================================ -->
+<html lang="es">
+<head>
+  <!-- Codificación y responsive (NO borrar) -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO: cambia título y descripción aquí -->
+  <title>GreenMe | Plantas de interior para transformar tu hogar</title>
+  <meta name="description" content="GreenMe: venta de plantas de interior, mantenimiento, delivery y eventos verdes en Lima. Transforma tu hogar hoja por hoja." />
+
+  <!-- Bootstrap 5 CSS (CDN oficial) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Iconos Bootstrap (usados en Servicios y Procesos) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Tipografía (cámbiala si quieres otra fuente) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <!-- Hoja de estilos propia (aquí están TODOS los colores y detalles) -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- ========================================== -->
+  <!-- SECCIÓN: NAVBAR / MENÚ SUPERIOR            -->
+  <!-- Cambia el logo (img) y los enlaces del menú-->
+  <!-- Logo recomendado: PNG transparente 200x60  -->
+  <!-- ========================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark gm-navbar fixed-top">
+    <div class="container">
+      <!-- LOGO: reemplaza el src por tu logo real -->
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+        <img src="logo.png" alt="Logo GreenMe" width="40" height="40" />
+        <span class="gm-brand-text">GREENME</span>
+      </a>
+
+      <!-- Botón hamburguesa: solo visible en móvil/tablet -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#gmMenu" aria-controls="gmMenu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- ENLACES DEL MENÚ: edita los textos y los href (#id de cada sección) -->
+      <div class="collapse navbar-collapse justify-content-end" id="gmMenu">
+        <ul class="navbar-nav align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#productos">Colección</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#beneficios">Sobre nosotros</a></li>
+          <!-- Botón destacado de contacto -->
+          <li class="nav-item ms-lg-2"><a class="btn gm-btn gm-btn-sm" href="#contacto">Contáctanos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================== -->
+  <!-- SECCIÓN: HERO / BANNER PRINCIPAL           -->
+  <!-- Cambia el título y la foto de fondo.       -->
+  <!-- Foto sugerida: jardín/plantas de noche     -->
+  <!-- Tamaño ideal: 1920x1080 px (horizontal)    -->
+  <!-- La imagen se define en styles.css -> .gm-hero (background-image) -->
+  <!-- ========================================== -->
+  <header id="hero" class="gm-hero d-flex align-items-center text-center">
+    <div class="container position-relative">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8">
+          <!-- TÍTULO PRINCIPAL: edítalo aquí -->
+          <h1 class="gm-hero-title">¡Cada hoja cuenta, empieza a transformar tu Hogar!</h1>
+          <!-- Subtítulo opcional: bórralo si no lo necesitas -->
+          <p class="gm-hero-sub d-none d-md-block">Plantas seleccionadas, asesoría y delivery para llenar de vida tus espacios.</p>
+          <a href="#productos" class="btn gm-btn mt-3">Ver colección</a>
+          </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================== -->
+  <!-- SECCIÓN: BENEFICIOS (3 tarjetas de texto)  -->
+  <!-- Cambia los textos de cada tarjeta          -->
+  <!-- Para añadir otra tarjeta: copia un .col-*  -->
+  <!-- ========================================== -->
+  <section id="beneficios" class="gm-section">
+    <div class="container">
+      <h2 class="gm-title text-center">Beneficios</h2>
+
+      <div class="row g-4 justify-content-center mt-2">
+        <!-- TARJETA 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gm-benefit h-100">
+            <p class="mb-0">Incrementan la humedad natural para cuidar la piel y las vías respiratorias, y renuevan constantemente el oxígeno del espacio mediante la fotosíntesis.</p>
+          </div>
+        </div>
+        <!-- TARJETA 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gm-benefit h-100">
+            <p class="mb-0">Reduce el estrés y transmite calma al conectar con la naturaleza, mientras que el hábito de cuidarlas ofrece una pausa mental gratificante.</p>
+          </div>
+        </div>
+        <!-- TARJETA 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="gm-benefit h-100">
+            <p class="mb-0">Mejora el rendimiento mental al potenciar la concentración, la memoria y la creatividad, mientras su follaje ayuda a amortiguar sutilmente el ruido de fondo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Línea divisoria decorativa -->
+  <div class="container"><hr class="gm-divider" /></div>
+
+  <!-- ========================================== -->
+  <!-- SECCIÓN: PRODUCTOS (grid de 6 plantas)     -->
+  <!-- Cambia nombre, foto y enlace de cada card  -->
+  <!-- Fotos sugeridas: planta en maceta blanca   -->
+  <!-- Tamaño ideal: 600x600 px (cuadrada)        -->
+  <!-- ========================================== -->
+  <section id="productos" class="gm-section">
+    <div class="container">
+      <h2 class="gm-title text-center">Productos</h2>
+
+      <div class="row g-4 mt-2">
+
+        <!-- PRODUCTO 1 -->
+         <div class="col-12 col-sm-6 col-lg-4">
+          <article class="gm-card h-100">
+            <h3 class="gm-card-title">Ave del Paraíso</h3>
+            <!-- FOTO DEL PRODUCTO (600x600) -->
+            <img src="ave del paraiso.png" class="gm-card-img" alt="Planta Ave del Paraíso en maceta blanca" loading="lazy" />
+            <!-- BOTÓN: cambia el href por tu link de compra/WhatsApp -->
+            <a href="#contacto" class="btn gm-btn w-100">Comprar</a>
+          </article>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="gm-card h-100">
+            <h3 class="gm-card-title">Costilla de Adán</h3>
+            <img src="costilla de adam.png" class="gm-card-img" alt="Costilla de Adán en maceta blanca" loading="lazy" />
+            <a href="#contacto" class="btn gm-btn w-100">Comprar</a>
+          </article>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="gm-card h-100">
+            <h3 class="gm-card-title">Lengua de suegra</h3>
+            <img src="planta 1.png" class="gm-card-img" alt="Sansevieria o lengua de suegra" loading="lazy" />
+            <a href="#contacto" class="btn gm-btn w-100">Comprar</a>
+          </article>
+        </div>
+
+        <!-- PRODUCTO 4 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="gm-card h-100">
+            <h3 class="gm-card-title">Suculenta</h3>
+            <img src="suculenta.png" class="gm-card-img" alt="Suculenta en maceta blanca" loading="lazy" />
+            <a href="#contacto" class="btn gm-btn w-100">Comprar</a>
+          </article>
+        </div>
+
+        <!-- PRODUCTO 5 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="gm-card h-100">
+            <h3 class="gm-card-title">Salvia</h3>
+            <img src="salvia.png" class="gm-card-img" alt="Planta de salvia" loading="lazy" />
+            <a href="#contacto" class="btn gm-btn w-100">Comprar</a>
+          </article>
+        </div>
+
+        <!-- PRODUCTO 6 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="gm-card h-100">
+            <h3 class="gm-card-title">Buxus</h3>
+            <img src="buxus .png" class="gm-card-img" alt="Buxus en maceta blanca" loading="lazy" />
+            <a href="#contacto" class="btn gm-btn w-100">Comprar</a>
+          </article>
+        </div>
+
+        </div>
+    </div>
+  </section>
+
+  <div class="container"><hr class="gm-divider" /></div>
+
+  <!-- ========================================== -->
+  <!-- SECCIÓN: SERVICIOS (3 iconos)              -->
+  <!-- Cambia icono (clase bi-*) y texto          -->
+  <!-- Fondo: foto de jardín/madera (1920x600)    -->
+  <!-- Se define en styles.css -> .gm-services    -->
+  <!-- ========================================== -->
+  <section id="servicios" class="gm-section gm-services text-center">
+    <div class="container position-relative">
+      <h2 class="gm-title">Servicios</h2>
+      <div class="row g-4 mt-2">
+        <!-- SERVICIO 1 -->
+        <div class="col-12 col-md-4">
+          <h3 class="gm-item-title">Eventos</h3>
+          <i class="bi bi-calendar2-check gm-icon" aria-hidden="true"></i>
+        </div>
+        <!-- SERVICIO 2 -->
+        <div class="col-12 col-md-4">
+          <h3 class="gm-item-title">Mantenimiento</h3>
+          <i class="bi bi-flower1 gm-icon" aria-hidden="true"></i>
+        </div>
+        <!-- SERVICIO 3 -->
+        <div class="col-12 col-md-4">
+          <h3 class="gm-item-title">Delivery</h3>
+          <i class="bi bi-geo-alt gm-icon" aria-hidden="true"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- SECCIÓN: PROCESOS (3 tarjetas con icono)   -->
+  <!-- Cambia iconos y títulos de cuidado         -->
+  <!-- ========================================== -->
+  <section id="procesos" class="gm-section">
+    <div class="container">
+      <h2 class="gm-title text-center">Procesos</h2>
+      <div class="row g-4 mt-2 text-center">
+        <!-- PROCESO 1 -->
+        <div class="col-12 col-md-4">
+          <div class="gm-process h-100">
+            <h3 class="gm-item-title">Buena iluminación</h3>
+            <i class="bi bi-lamp gm-icon" aria-hidden="true"></i>
+          </div>
+        </div>
+        <!-- PROCESO 2 -->
+        <div class="col-12 col-md-4">
+          <div class="gm-process h-100">
+            <h3 class="gm-item-title">Riego Constante</h3>
+            <i class="bi bi-droplet gm-icon" aria-hidden="true"></i>
+          </div>
+        </div>
+        <!-- PROCESO 3 -->
+        <div class="col-12 col-md-4">
+          <div class="gm-process h-100">
+            <h3 class="gm-item-title">Nutrición y Sustrato</h3>
+            <i class="bi bi-clipboard2-plus gm-icon" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+      </div>
+  </section>
+
+  <div class="container"><hr class="gm-divider" /></div>
+
+  <!-- ========================================== -->
+  <!-- SECCIÓN: RESEÑAS / TESTIMONIOS             -->
+  <!-- Cambia foto (120x120 cuadrada), nombre,    -->
+  <!-- texto y cantidad de estrellas              -->
+  <!-- ========================================== -->
+  <section id="resenas" class="gm-section gm-reviews">
+    <div class="container position-relative">
+      <h2 class="gm-title text-center">Reseñas</h2>
+      <div class="row g-4 mt-2 justify-content-center">
+
+        <!-- RESEÑA 1 -->
+        <div class="col-12 col-lg-5">
+          <div class="gm-review d-flex align-items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=80" class="gm-avatar" alt="Foto de María Castillo" loading="lazy" />
+            <div>
+              <h3 class="gm-review-name">María Castillo</h3>
+              <p class="gm-review-text">"Tenía dudas de pedir por internet, pero la planta llegó impecable y bien protegida. La atención por WhatsApp fue rapidísima. ¡Súper recomendados!"</p>
+              <div class="gm-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESEÑA 2 -->
+        <div class="col-12 col-lg-5">
+          <div class="gm-review d-flex align-items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" class="gm-avatar" alt="Foto de Mario Salazar" loading="lazy" />
+            <div>
+              <h3 class="gm-review-name">Mario Salazar</h3>
+              <p class="gm-review-text">"La planta llegó sana, verde y en perfecto estado. Se nota la dedicación en el empaque y la ayuda que me dieron para cuidarla fue genial."</p>
+              <div class="gm-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- SECCIÓN: FOOTER / PIE DE PÁGINA            -->
+  <!-- Cambia logo, enlaces legales y datos de    -->
+  <!-- contacto (teléfono, dirección, web)        -->
+  <!-- ========================================== -->
+  <footer id="contacto" class="gm-footer">
+    <div class="container">
+      <div class="row gy-4 align-items-start">
+
+        <!-- Columna 1: logo -->
+        <div class="col-12 col-lg-3 text-center text-lg-start">
+          <img src="logo.png" alt="Logo GreenMe" class="img-fluid gm-footer-logo" />
+        </div>
+
+        <!-- Columna 2: ayuda -->
+        <div class="col-6 col-lg-3">
+          <ul class="gm-footer-list">
+            <li><a href="#">Preguntas frecuentes</a></li>
+            <li><a href="#">Centro de ayuda</a></li>
+            <li><a href="#">Política de cambios</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: legal -->
+        <div class="col-6 col-lg-3">
+          <ul class="gm-footer-list">
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Avisos legales</a></li>
+            <li><a href="#">Libro de reclamaciones</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: contacto (CAMBIA TELÉFONO Y DIRECCIÓN) -->
+        <div class="col-12 col-lg-3">
+          <ul class="gm-footer-list">
+            <li>(01) 810-3333 / 961 124 011</li>
+            <li>Av. El Polo 789, Santiago de Surco</li>
+            <li><a href="#">www.greenme.com.pe</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS (necesario para el menú hamburguesa) -->
+  <script src="banner principal.jpg"></script>
+</body>
+</html>
